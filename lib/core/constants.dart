@@ -1,6 +1,6 @@
 class AppConstants {
   // Keep in sync with pubspec.yaml version (before the +build).
-  static const version = '1.0.5';
+  static const version = '1.0.6';
   static const appName = 'Multi-File Search by LixTools - v$version';
   static const appId = 'com.multifilesearch.multi_file_search';
   static const windowTitle = appName;
