@@ -1,0 +1,3 @@
+Hello world
+This file mentions ALPHA once.
+Another line with alpha in lowercase.

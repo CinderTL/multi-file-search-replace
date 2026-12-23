@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Multi-File Search
+GenericName=Multi-file text search
+Comment=Search and replace text across files in a folder — by LixTools
+Exec=multi-file-search %U
+TryExec=multi-file-search
+Icon=multi-file-search
+Terminal=false
+Categories=Utility;
+MimeType=inode/directory;
+StartupNotify=true
+# Must match GTK APPLICATION_ID so Plasma/Wayland keeps the real icon in the taskbar
+StartupWMClass=com.multifilesearch.multi_file_search
+Keywords=search;replace;files;text;lixtools;multi-file;
+X-GNOME-UsesNotifications=false

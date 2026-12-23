@@ -1,0 +1,8 @@
+Step 1:
+    Right click in the folder with the file and open terminal (i.e. ctrl+alt+t)
+Steo 2:
+    sudo apt install ./multi-file-search_1.0.4-5_amd64.deb
+Step 3:
+    Press Enter
+
+Note: To add the app to the right-click context menu, click the "Add to Right-Click Menu" button after launching the app.

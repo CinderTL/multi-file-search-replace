@@ -1,0 +1,16 @@
+Windows Registry Editor Version 5.00
+
+; Import after replacing REPLACE_WITH_EXE with the full path to multi_file_search.exe
+; Or use the in-app "Install shell integration" button.
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\MultiFileSearch]
+@="Search with Multi-File Search"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\MultiFileSearch\command]
+@="\"REPLACE_WITH_EXE\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\Background\shell\MultiFileSearch]
+@="Search with Multi-File Search"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\Background\shell\MultiFileSearch\command]
+@="\"REPLACE_WITH_EXE\" \"%V\""

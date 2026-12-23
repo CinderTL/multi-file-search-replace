@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "replacements": [
+    {
+      "find": "Class: Medic",
+      "replace": "Class: Medical Apprentice",
+      "exact": true
+    },
+    {
+      "find": "Gao Qing",
+      "replace": "Gao Chen",
+      "exact": true
+    },
+    {
+      "find": "Scarlet Gold",
+      "replace": "Red Gold",
+      "exact": true
+    },
+    {
+      "find": "Crimson",
+      "replace": "Red Gold",
+      "exact": true
+    }
+  ]
+}
